@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Calculator</title>
+    <link rel="stylesheet" href="style.css">
+
+   
+</head>
+
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <div class="calc-container">
+        <div class="top-bar">
+            <div class="mode-indicator" id="modeToggle">
+                <span id="modeIcon">🌙</span>
+                <span id="modeText">Night mode</span>
+            </div>
+            <button id="openCurrencyPanel" class="menu-btn">☰</button>
+        </div>
+        
+        <div class="display" id="display">
+            <div class="display-number">73</div>
+            <div class="display-words">Seventy Three</div>
+        </div>
+
+        <div class="buttons">
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+            <button class="operator">÷</button>
+
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button class="operator">×</button>
+
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button class="operator">−</button>
+
+            <button>0</button>
+            <button>.</button>
+            <button class="equals">=</button>
+            <button class="operator">+</button>
+            
+            <button class="operator">C</button>
+            <button class="operator">⌫</button>
+            <button class="operator">GT</button>
+            <button class="operator">%</button>
+        </div>
+    </div>
+
+    <div id="currencyPanel" class="currency-panel">
+        <div class="panel-header">
+            <h3>Currency</h3>
+            <button class="close-btn" id="closeCurrencyPanel">×</button>
+        </div>
+        <div class="currency-list">
+            <button data-c="INR">🇮🇳 Indian Rupee (INR)</button>
+            <button data-c="USD">🇺🇸 US Dollar (USD)</button>
+            <button data-c="EUR">🇪🇺 Euro (EUR)</button>
+            <button data-c="GBP">🇬🇧 British Pound (GBP)</button>
+            <button data-c="JPY">🇯🇵 Japanese Yen (JPY)</button>
+            <button data-c="KRW">🇰🇷 Korean Won (KRW)</button>
+        </div>
+    </div>
+     <script src="script.js"></script>
+
+</body>
+
+</html>
